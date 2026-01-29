@@ -1,0 +1,6 @@
+environment             = "production"
+app_name               = "octocat-supply"
+resource_group_name    = "octocat-supply-production"
+acr_name               = "octocatsupplyacr"
+acr_resource_group_name = "octocat-supply-production"
+image_tag              = "stable"

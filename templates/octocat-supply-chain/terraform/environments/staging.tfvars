@@ -1,0 +1,6 @@
+environment             = "staging"
+app_name               = "octocat-supply"
+resource_group_name    = "octocat-supply-staging"
+acr_name               = "octocatsupplyacr"
+acr_resource_group_name = "octocat-supply-production"
+image_tag              = "latest"
